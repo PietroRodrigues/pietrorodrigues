@@ -1,88 +1,75 @@
 <div align="center">
 
-<h1>Software Developer</h1>
+# Software Developer
 
-<p>
-Software Development • Application Development • Automation
-</p>
-
-</div>
-
-<br>
-
-<div align="center">
+**Software Development · Backend Systems · Application Development**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=3FB950)](https://www.linkedin.com/in/pietrorodrigues)
-[![Gmail](https://img.shields.io/badge/Gmail-18181B?style=for-the-badge&logo=gmail&logoColor=3FB950)](mailto:pietrorodrigues.dev@gmail.com)
+[![Email](https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=3FB950)](mailto:pietrorodrigues.dev@gmail.com)
 
 </div>
 
 ---
 
-Software Developer focused on designing and building applications, exploring software architecture, and creating practical solutions through technology.
+I work on software projects involving application development, backend systems, automation and the integration of different technologies. My current focus is building maintainable applications and understanding the engineering decisions behind them, from architecture and data handling to testing and delivery.
 
-I aim to transform theoretical knowledge into real-world projects by applying development practices, exploring different technologies, and improving my problem-solving approach.
+I am pursuing opportunities to apply these skills in a software development internship.
 
-I continuously develop my skills through personal projects, learning new technologies, and applying concepts such as clean code, software organization, and maintainable solutions.
+## Featured Projects
 
----
+### [PiCode](https://github.com/PietroRodrigues/PiCode)
 
-<div align="center">
+A local terminal AI agent built with **C#/.NET and TypeScript**. It separates the backend from the terminal interface through an NDJSON protocol and includes local model integration, workspace-scoped tools, session persistence, automated tests and CI.
 
-<h1>Development Focus</h1>
+**Stack:** C# · .NET 10 · TypeScript · Bun · OpenTUI · Ollama
 
-![Software Development](https://img.shields.io/badge/Software%20Development-18181B?style=for-the-badge&logo=code&logoColor=3FB950)
-![Mobile Applications](https://img.shields.io/badge/Mobile%20Applications-18181B?style=for-the-badge&logo=android&logoColor=3FB950)
-![Automation](https://img.shields.io/badge/Automation-18181B?style=for-the-badge&logo=robotframework&logoColor=3FB950)
+### [APPets](https://github.com/PietroRodrigues/Appets)
 
-</div>
+A Flutter mobile application for pet adoption and lost-pet announcements. It includes authentication, a paginated feed, search and filters, favorites, image handling and Firebase integration.
 
-<div align="center">
+**Stack:** Flutter · Dart · Firebase Authentication · Cloud Firestore · Firebase Storage
 
-<h1>Technologies</h1>
+## Other Projects
 
-</div>
+- [Asteroids X](https://github.com/PietroRodrigues/Asteroids-X) — Python/Pygame arcade game with local multiplayer modes and a SQLite score ranking.
+- [Task Manager RESTful](https://github.com/PietroRodrigues/Task_Manager_RESTful) — Java REST API using Spring Boot, Spring Data JPA and MySQL.
+- [Invaders](https://github.com/PietroRodrigues/Invaders) — Unity/C# gameplay prototype with combat, environmental hazards and a state-driven boss encounter.
+- [Lonely](https://github.com/PietroRodrigues/Lonely) — Unity/C# third-person 3D prototype focused on character animation, environment and camera systems.
 
-### Languages
+## Technologies
 
-![C#](https://img.shields.io/badge/C%23-18181B?style=for-the-badge&logo=csharp&logoColor=3FB950)
-![Python](https://img.shields.io/badge/Python-18181B?style=for-the-badge&logo=python&logoColor=3FB950)
-![Dart](https://img.shields.io/badge/Dart-18181B?style=for-the-badge&logo=dart&logoColor=3FB950)
-![Java](https://img.shields.io/badge/Java-18181B?style=for-the-badge&logo=openjdk&logoColor=3FB950)
-![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=for-the-badge&logo=javascript&logoColor=3FB950)
-![SQL](https://img.shields.io/badge/SQL-18181B?style=for-the-badge&logo=postgresql&logoColor=3FB950)
+**Languages**
 
----
+![C#](https://img.shields.io/badge/C%23-18181B?style=flat-square&logo=csharp&logoColor=3FB950)
+![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=3FB950)
+![Dart](https://img.shields.io/badge/Dart-18181B?style=flat-square&logo=dart&logoColor=3FB950)
+![Java](https://img.shields.io/badge/Java-18181B?style=flat-square&logo=openjdk&logoColor=3FB950)
+![TypeScript](https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=3FB950)
+![SQL](https://img.shields.io/badge/SQL-18181B?style=flat-square&logo=postgresql&logoColor=3FB950)
 
-### Frameworks and Platforms
+**Frameworks and platforms**
 
-![Flutter](https://img.shields.io/badge/Flutter-18181B?style=for-the-badge&logo=flutter&logoColor=3FB950)
-![.NET](https://img.shields.io/badge/.NET-18181B?style=for-the-badge&logo=dotnet&logoColor=3FB950)
-![Firebase](https://img.shields.io/badge/Firebase-18181B?style=for-the-badge&logo=firebase&logoColor=3FB950)
+![.NET](https://img.shields.io/badge/.NET-18181B?style=flat-square&logo=dotnet&logoColor=3FB950)
+![Flutter](https://img.shields.io/badge/Flutter-18181B?style=flat-square&logo=flutter&logoColor=3FB950)
+![Firebase](https://img.shields.io/badge/Firebase-18181B?style=flat-square&logo=firebase&logoColor=3FB950)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-18181B?style=flat-square&logo=springboot&logoColor=3FB950)
+![Unity](https://img.shields.io/badge/Unity-18181B?style=flat-square&logo=unity&logoColor=3FB950)
 
----
+**Databases and tools**
 
-### Databases
+![Firestore](https://img.shields.io/badge/Firestore-18181B?style=flat-square&logo=firebase&logoColor=3FB950)
+![SQLite](https://img.shields.io/badge/SQLite-18181B?style=flat-square&logo=sqlite&logoColor=3FB950)
+![MySQL](https://img.shields.io/badge/MySQL-18181B?style=flat-square&logo=mysql&logoColor=3FB950)
+![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=3FB950)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-18181B?style=flat-square&logo=githubactions&logoColor=3FB950)
 
-![Firestore](https://img.shields.io/badge/Firestore-18181B?style=for-the-badge&logo=firebase&logoColor=3FB950)
-![SQLite](https://img.shields.io/badge/SQLite-18181B?style=for-the-badge&logo=sqlite&logoColor=3FB950)
-![MySQL](https://img.shields.io/badge/MySQL-18181B?style=for-the-badge&logo=mysql&logoColor=3FB950)
+## Education
 
----
+**Software Engineering** — Centro Universitário Internacional (UNINTER)  
+Distance learning · Expected completion: December 2027
 
-### Tools
+## Contact
 
-![Git](https://img.shields.io/badge/Git-18181B?style=for-the-badge&logo=git&logoColor=3FB950)
-![GitHub](https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=3FB950)
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-18181B?style=for-the-badge&logo=visualstudiocode&logoColor=3FB950)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-18181B?style=for-the-badge&logo=androidstudio&logoColor=3FB950)
-![PlatformIO](https://img.shields.io/badge/PlatformIO-18181B?style=for-the-badge&logo=platformio&logoColor=3FB950)
-
----
-
-### Operating Systems
-
-![Windows](https://img.shields.io/badge/Windows-18181B?style=for-the-badge&logo=windows&logoColor=3FB950)
-![Linux](https://img.shields.io/badge/Linux-18181B?style=for-the-badge&logo=linux&logoColor=3FB950)
-
----
+- **LinkedIn:** [linkedin.com/in/pietrorodrigues](https://www.linkedin.com/in/pietrorodrigues)
+- **Email:** [pietrorodrigues.dev@gmail.com](mailto:pietrorodrigues.dev@gmail.com)
+- **GitHub:** [github.com/PietroRodrigues](https://github.com/PietroRodrigues)
