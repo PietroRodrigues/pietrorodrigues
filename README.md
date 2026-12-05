@@ -1,8 +1,8 @@
 <div align="center">
 
-# Software Developer
+# Desenvolvedor de Software
 
-**Software Development · Backend Systems · Application Development**
+**Desenvolvimento de Software · Sistemas de Backend · Desenvolvimento de Aplicações**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=3FB950)](https://www.linkedin.com/in/pietrorodrigues)
 [![Email](https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=3FB950)](mailto:pietrorodrigues.dev@gmail.com)
@@ -11,34 +11,34 @@
 
 ---
 
-I work on software projects involving application development, backend systems, automation and the integration of different technologies. My current focus is building maintainable applications and understanding the engineering decisions behind them, from architecture and data handling to testing and delivery.
+Desenvolvo projetos de software envolvendo aplicações, sistemas de backend, automação e integração entre diferentes tecnologias. Meu foco atual está na construção de aplicações sustentáveis e na compreensão das decisões de engenharia envolvidas em cada etapa, desde arquitetura e manipulação de dados até testes e entrega.
 
-I am pursuing opportunities to apply these skills in a software development internship.
+Busco uma oportunidade de estágio em desenvolvimento de software para aplicar e aprofundar esses conhecimentos em projetos reais.
 
-## Featured Projects
+## Projetos em destaque
 
 ### [PiCode](https://github.com/PietroRodrigues/PiCode)
 
-A local terminal AI agent built with **C#/.NET and TypeScript**. It separates the backend from the terminal interface through an NDJSON protocol and includes local model integration, workspace-scoped tools, session persistence, automated tests and CI.
+Agente de inteligência artificial local executado no terminal, desenvolvido com **C#/.NET e TypeScript**. Separa o backend da interface de terminal por meio de um protocolo NDJSON e inclui integração com modelos locais, ferramentas restritas ao espaço de trabalho, persistência de sessões, testes automatizados e integração contínua.
 
-**Stack:** C# · .NET 10 · TypeScript · Bun · OpenTUI · Ollama
+**Tecnologias:** C# · .NET 10 · TypeScript · Bun · OpenTUI · Ollama
 
 ### [APPets](https://github.com/PietroRodrigues/Appets)
 
-A Flutter mobile application for pet adoption and lost-pet announcements. It includes authentication, a paginated feed, search and filters, favorites, image handling and Firebase integration.
+Aplicativo mobile desenvolvido com Flutter para adoção de animais e divulgação de animais perdidos. Inclui autenticação, feed com paginação, busca e filtros, favoritos, tratamento de imagens e integração com Firebase.
 
 **Stack:** Flutter · Dart · Firebase Authentication · Cloud Firestore · Firebase Storage
 
-## Other Projects
+## Outros projetos
 
-- [Asteroids X](https://github.com/PietroRodrigues/Asteroids-X) — Python/Pygame arcade game with local multiplayer modes and a SQLite score ranking.
-- [Task Manager RESTful](https://github.com/PietroRodrigues/Task_Manager_RESTful) — Java REST API using Spring Boot, Spring Data JPA and MySQL.
-- [Invaders](https://github.com/PietroRodrigues/Invaders) — Unity/C# gameplay prototype with combat, environmental hazards and a state-driven boss encounter.
-- [Lonely](https://github.com/PietroRodrigues/Lonely) — Unity/C# third-person 3D prototype focused on character animation, environment and camera systems.
+- [Asteroids X](https://github.com/PietroRodrigues/Asteroids-X) — Python/Pygame jogo arcade com modos multijogador local e ranking persistido em SQLite.
+- [Task Manager RESTful](https://github.com/PietroRodrigues/Task_Manager_RESTful) — API REST em Java com Spring Boot, Spring Data JPA e MySQL.
+- [Invaders](https://github.com/PietroRodrigues/Invaders) — Unity/C# protótipo de jogabilidade com combate, perigos ambientais e confronto com chefe controlado por estados.
+- [Lonely](https://github.com/PietroRodrigues/Lonely) — Unity/C# protótipo 3D em terceira pessoa, com foco em animação de personagem, ambiente e sistemas de câmera.
 
-## Technologies
+## Tecnologias
 
-**Languages**
+**Linguagens**
 
 ![C#](https://img.shields.io/badge/C%23-18181B?style=flat-square&logo=csharp&logoColor=3FB950)
 ![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=3FB950)
@@ -47,7 +47,7 @@ A Flutter mobile application for pet adoption and lost-pet announcements. It inc
 ![TypeScript](https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=3FB950)
 ![SQL](https://img.shields.io/badge/SQL-18181B?style=flat-square&logo=postgresql&logoColor=3FB950)
 
-**Frameworks and platforms**
+**Frameworks e plataformas**
 
 ![.NET](https://img.shields.io/badge/.NET-18181B?style=flat-square&logo=dotnet&logoColor=3FB950)
 ![Flutter](https://img.shields.io/badge/Flutter-18181B?style=flat-square&logo=flutter&logoColor=3FB950)
@@ -55,7 +55,7 @@ A Flutter mobile application for pet adoption and lost-pet announcements. It inc
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-18181B?style=flat-square&logo=springboot&logoColor=3FB950)
 ![Unity](https://img.shields.io/badge/Unity-18181B?style=flat-square&logo=unity&logoColor=3FB950)
 
-**Databases and tools**
+**Bancos de dados e ferramentas**
 
 ![Firestore](https://img.shields.io/badge/Firestore-18181B?style=flat-square&logo=firebase&logoColor=3FB950)
 ![SQLite](https://img.shields.io/badge/SQLite-18181B?style=flat-square&logo=sqlite&logoColor=3FB950)
@@ -63,13 +63,13 @@ A Flutter mobile application for pet adoption and lost-pet announcements. It inc
 ![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=3FB950)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-18181B?style=flat-square&logo=githubactions&logoColor=3FB950)
 
-## Education
+## Formação
 
-**Software Engineering** — Centro Universitário Internacional (UNINTER)  
-Distance learning · Expected completion: December 2027
+**Engenharia de Software** — Centro Universitário Internacional (UNINTER)  
+Ensino a distância · Previsão de conclusão: dezembro de 2027
 
-## Contact
+## Contato
 
 - **LinkedIn:** [linkedin.com/in/pietrorodrigues](https://www.linkedin.com/in/pietrorodrigues)
-- **Email:** [pietrorodrigues.dev@gmail.com](mailto:pietrorodrigues.dev@gmail.com)
+- **E-mail:** [pietrorodrigues.dev@gmail.com](mailto:pietrorodrigues.dev@gmail.com)
 - **GitHub:** [github.com/PietroRodrigues](https://github.com/PietroRodrigues)
